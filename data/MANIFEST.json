@@ -1,0 +1,218 @@
+{
+  "description": "Local copies of the public datasets used by Halo, with checksums for verification.",
+  "computed": "2026-12-26",
+  "files": [
+    {
+      "path": "data/crowd-enVent/LICENSE.txt",
+      "bytes": 15573,
+      "sha256": "29bfb8b1631233bcdf0c4db6b74f14f5f9dbcf8c2fc55167da135f9d261b63db"
+    },
+    {
+      "path": "data/crowd-enVent/corpus/crowd-enVent_generation.tsv",
+      "bytes": 3717535,
+      "sha256": "3d2536b555ac7005080c2cd35aadb4d570992bca70d2017e4d8939525fa3a86b"
+    },
+    {
+      "path": "data/crowd-enVent/corpus/crowd-enVent_validation.tsv",
+      "bytes": 1447092,
+      "sha256": "ab64ebb18368a0342f2e890e9194cd70367387547936d9e343ba7881ec4314e3"
+    },
+    {
+      "path": "data/crowd-enVent/crowd-enVent2023.zip",
+      "bytes": 20407390,
+      "sha256": "61c22527795669a0556df8d7441d3a7bf13ef8b2266b0433881645e92bf885e6"
+    },
+    {
+      "path": "data/crowd-enVent/readme.txt",
+      "bytes": 13511,
+      "sha256": "499f59778afb196db68fc2182c4b20cd19af0d1c9eb3405203a7ea1b934f5716"
+    },
+    {
+      "path": "data/dev.tsv",
+      "bytes": 439059,
+      "sha256": "575489c079c9de1097062a01738f998590d6b7ead66dd1c9fd1d2ba01fd8bc62"
+    },
+    {
+      "path": "data/ekman_mapping.json",
+      "bytes": 396,
+      "sha256": "d6b1fea382917c1685c42e1324a0344106be9390f52a3850ce032656d103a328"
+    },
+    {
+      "path": "data/emotions.txt",
+      "bytes": 248,
+      "sha256": "45c3ef86782d2a4d7fedcd6d8c111aa0d0e94720689bd164fac94fefb4495a89"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-anger-dev.txt",
+      "bytes": 48369,
+      "sha256": "bbce220a30bf3b89ef9d9615da68c88c96060fa167bb8dd93f913a8e336b6031"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-anger-test-gold.txt",
+      "bytes": 1317646,
+      "sha256": "e3ba54b5e6cc6b2058014f16f4119420b11efc2149ed575cd2494ecccf998718"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-anger-train.txt",
+      "bytes": 206289,
+      "sha256": "401b871be92c09adf178ffdf6f5f39a27dba61e434874ea9fc9cd3b3fb4b318a"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-fear-dev.txt",
+      "bytes": 48201,
+      "sha256": "f9b523a310a1d612c4a8880035fd48c4b5533e2b4150c774ef57e7e454cb8a61"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-fear-test-gold.txt",
+      "bytes": 1298895,
+      "sha256": "d1de0036a38b9052155846dd53a5f2f04fb37720472aa9578ee935f3fdcad69a"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-fear-train.txt",
+      "bytes": 278402,
+      "sha256": "86b2b01b99bf8b4a8bb5f201d3d05c812a5aa6e23edeb981ac582003203cbc06"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-joy-dev.txt",
+      "bytes": 35285,
+      "sha256": "06fa31326139113566ea3bb02948117ce3b32fc6e869ff2f207caee822a9017e"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-joy-test-gold.txt",
+      "bytes": 1294206,
+      "sha256": "3b4c2d8827c7531676a0432d6630d173cfe9b51d300d46284cd53c0219a00e42"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-joy-train.txt",
+      "bytes": 194005,
+      "sha256": "e58aa9ed0f5669716c8946cafd67469718a6201de7640677d3d69e9d3ad79aaf"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-sadness-dev.txt",
+      "bytes": 49623,
+      "sha256": "a83e6f7197e2085e3a68e79a746396d35caefd9f3b8994bdb763197fc21ba169"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-sadness-test-gold.txt",
+      "bytes": 1347719,
+      "sha256": "62e167d8fc128d64dfc262f40dad4e65ac48f6fbd1289940717da873f7bfb133"
+    },
+    {
+      "path": "data/semeval2018/EI-reg-En-sadness-train.txt",
+      "bytes": 193232,
+      "sha256": "ddd81a4f8a33b28fd6e64d8dd4a9fa7adfd773b7709b55a80e62840bbda2aaf3"
+    },
+    {
+      "path": "data/semeval2018/Valence-reg-En-dev.txt",
+      "bytes": 56295,
+      "sha256": "859f6443b4e11f6eb49a624c061c082a5d1a27c646b038a86aaa067f175fa3b5"
+    },
+    {
+      "path": "data/semeval2018/Valence-reg-En-test-gold.txt",
+      "bytes": 1344792,
+      "sha256": "dfec193a248d63a27ebe33ce2e4d1b6ecbf7a60e07f0faa6d06f4055fa5a5dcb"
+    },
+    {
+      "path": "data/semeval2018/Valence-reg-En-train.txt",
+      "bytes": 146309,
+      "sha256": "7181e15f017e09ec78f4e609a6c46a124dbe2136a914e6d49a27644c0d6e4c21"
+    },
+    {
+      "path": "data/sentiment_mapping.json",
+      "bytes": 367,
+      "sha256": "801f6f028082141bd38541a4b14d65b33bdc55d29c7b2aaa029fefecf206f76b"
+    },
+    {
+      "path": "data/test.tsv",
+      "bytes": 436706,
+      "sha256": "0587b2dd8b27b97352adbfc3fb083d46005c8946657fdc2b1ca8b1cc7f1f8be4"
+    },
+    {
+      "path": "data/train.tsv",
+      "bytes": 3519053,
+      "sha256": "1c254a142be5c00e80d819b9ae1bbd36d94b2eeb8f4b1271846508d57e57d9c5"
+    }
+  ],
+  "goemotions": {
+    "train.tsv": 43410,
+    "dev.tsv": 5426,
+    "test.tsv": 5427
+  },
+  "semeval2018": [
+    {
+      "task": "EI-reg-En-anger",
+      "train": {
+        "rows": 1701,
+        "official_ids": 1701
+      },
+      "dev": {
+        "rows": 388,
+        "official_ids": 388
+      },
+      "test-gold": {
+        "rows": 17939,
+        "official_ids": 1002
+      }
+    },
+    {
+      "task": "EI-reg-En-fear",
+      "train": {
+        "rows": 2252,
+        "official_ids": 2252
+      },
+      "dev": {
+        "rows": 389,
+        "official_ids": 389
+      },
+      "test-gold": {
+        "rows": 17923,
+        "official_ids": 986
+      }
+    },
+    {
+      "task": "EI-reg-En-joy",
+      "train": {
+        "rows": 1616,
+        "official_ids": 1616
+      },
+      "dev": {
+        "rows": 290,
+        "official_ids": 290
+      },
+      "test-gold": {
+        "rows": 18042,
+        "official_ids": 1105
+      }
+    },
+    {
+      "task": "EI-reg-En-sadness",
+      "train": {
+        "rows": 1533,
+        "official_ids": 1533
+      },
+      "dev": {
+        "rows": 397,
+        "official_ids": 397
+      },
+      "test-gold": {
+        "rows": 17912,
+        "official_ids": 975
+      }
+    },
+    {
+      "task": "Valence-reg-En",
+      "train": {
+        "rows": 1181,
+        "official_ids": 1181
+      },
+      "dev": {
+        "rows": 449,
+        "official_ids": 449
+      },
+      "test-gold": {
+        "rows": 17874,
+        "official_ids": 937
+      }
+    }
+  ]
+}

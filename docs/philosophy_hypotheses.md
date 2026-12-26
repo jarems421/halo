@@ -1,0 +1,48 @@
+# Halo — Pre-Training Philosophical Hypotheses
+
+**Status:** written before model training. These are design hypotheses, not findings about real people. The evidence maps are in [philosophy_emotions_notes.md](philosophy_emotions_notes.md) (79 references) and [philosophy_morality_notes.md](philosophy_morality_notes.md) (66 references). Together they survey about 125 distinct works across Greek, Roman, early Chinese, Indian, Islamic, African, early modern, phenomenological, analytic, and empirical traditions.
+
+## Working answer to "what is an emotion?"
+
+No single theory wins. The usable convergence is this: an emotion is a **multi-component episode**. It involves (1) an evaluation of something relative to a person's concerns, (2) felt valence and arousal, (3) bodily and expressive changes, (4) action tendencies, and (5) a culturally learned label. Feeling theories, cognitive/evaluative theories, perceptual theories, motivational theories, and constructionist accounts each capture one part and each have counterexamples. Halo will therefore never output only one label. It will output a profile with separate channels.
+
+## Working answer to "what is morality?"
+
+Metaethics is unsettled. Realism, expressivism, constructivism, relativism, and error theory all have serious defenders. Normative ethics is also plural: consequences, duties, virtues, relationships, compassion, community, and fair agreement pick out different concerns. Halo will not encode one contested doctrine as "the moral truth." It will represent **moral cognition descriptively**: which concerns a synthetic person holds, how an event fits or violates those concerns, and which moral emotions follow. Normative verdicts, if any, must be tied to an explicit profile and shown as perspective-dependent.
+
+## Pre-training hypotheses
+
+| ID | Hypothesis | Philosophical basis | Halo design rule | How Halo tests or shows it |
+|---|---|---|---|---|
+| **P1** | Emotion is a profile, not a scalar or single label. | SEP *Emotion* (feeling, evaluative, motivational traditions); Frijda's action readiness; Barrett's constructionism. | Return joint 28-label probabilities, positive and negative mass, ambivalence, core affect (valence, arousal, dominance), appraisal, intensity, and tendencies. | Held-out multi-label metrics; mixed-feeling scenario tests. |
+| **P2** | Emotions are concern-relative appraisals. | Aristotle and Stoics on evaluative appearances; Arnold, Lazarus, Scherer; Nussbaum's eudaimonistic judgments; crowd-enVENT. | Predict appraisal dimensions as a first-class output from the crowd-enVENT-trained head, not only as explanatory text. | Held-out Pearson r per appraisal dimension against crowd-enVENT test labels. |
+| **P3** | Emotions have intentional objects and frames. | Kenny's particular/formal object; de Sousa on paradigm scenarios; Sartre on framing; phenomenology. | Extract and expose an inferred object block: target, blamed or credited agent, certainty, temporal focus, and missing fields marked as unknown. | Inspectable in every API result; UI shows object and frame as inference. |
+| **P4** | Felt, shown, and evaluated are distinct. | SEP *Emotion* on fittingness, warrant, coherence; D'Arms and Jacobson; display-rule research; Matsumoto. | Keep `felt` separate from `expressed` (persona expressiveness and context) and from `reflective evaluation` (persona standards). | Persona tests: same text with high vs low expressiveness changes display, not the core classifier. |
+| **P5** | Mixed feelings and ambivalence are normal. | Larsen on mixed emotions; Berrios et al. meta-analysis; Thompson et al. on bipolar masking. | Never force labels into a softmax. Report positive mass, negative mass, and `ambivalence = min(pos, neg)`; allow conflicting outputs. | Bittersweet and bittersweet-game-loop cases; forced single-label baselines fail these checks. |
+| **P6** | Recalcitrance matters: one can feel what one does not endorse. | SEP *Emotion* §§5, 7.1 on recalcitrant emotions; Nussbaum on transition-anger. | Compute an automatic appraisal response and a slower reflective evaluation as separate channels. Reflective evaluation compares the response with the persona's value profile. | "Angry but values fairness" scenario: anger stays high, reflective endorsement drops. |
+| **P7** | No single affective ideal is "the healthy one." | Tsai on ideal affect; SEP entries on Confucian, Daoist, Buddhist, Islamic virtue, and Ubuntu ethics; Parkinson on cultural calibration. | Provide optional philosophical lenses (Humean sympathy, Stoic, Confucian relational, Buddhist compassion, Ubuntu, Kantian respect) as explicit priors, not hidden defaults. Do not score calm or excitement as universally better. | Lens presets change salience and regulation framing only; the base classifier is unchanged. |
+| **P8** | Mood is background and time-extended. | Heidegger's attunement; Husserl on feelings becoming mood-like; Ratcliffe; ALMA and Marinier–Laird mood dynamics. | Keep mood as a persistent state that decays toward baseline, moves toward episodes, and biases later appraisal and intensity. | Sequence tests: same second event yields different felt intensity after a positive vs negative first event. |
+| **P9** | Moral concerns are plural and profile-specific. | MFT (and its critiques); Schwartz's value circle; care ethics; Ubuntu; Confucian relational ethics; value pluralism. | Persona carries explicit weights for Care, Fairness, Loyalty, Authority, Sanctity, and Liberty. Values bias felt response and reflective evaluation; no global goodness score exists. | Persona swap tests: same event, different value weights, different moral emotions. |
+| **P10** | Self-conscious moral emotions need standards and agency. | Tangney et al. on guilt, shame, pride; Haidt on moral emotions; Nagel and Williams on moral luck; crowd-enVENT responsibility/control items. | Use agency, self/other responsibility, control, and standards when shaping remorse, embarrassment, pride, gratitude, anger, and disapproval. | Scenario checks: own controllable fault -> remorse; public exposure -> embarrassment; own standard met -> pride. |
+| **P11** | Other minds are inferred, not read. | SEP *Other Minds*; simulation theory and its egocentric-bias critique; emotion granularity research; cultural variation. | Outputs are probabilistic estimates with top alternatives, uncertainty, and source mode (`expressed`, `evoked`, `simulated`). Do not claim access to a person's true inner state. | API schema never exposes a "true emotion" field. Report top-2 alternatives and uncertainty. |
+| **P12** | Descriptive prediction and normative endorsement must not mix. | Hume's is/ought gap; metaethical disagreement; Gabriel on fair terms of cooperation; pluralistic alignment. | `felt_response` (prediction) and `value_appraisal` (fit with this persona's standards) are separate objects. Halo adds no filters, content moderation, or imposed doctrine. | Review API output: value judgments only appear under the persona's explicit value profile. |
+
+## Consequences for training (fixed before seeing test results)
+
+1. **Base classifier is descriptive only.** Train on GoEmotions labels (expressed or perceived emotion in text). Do not train it to output "correct" or "healthy" emotions.
+2. **Appraisal is supervised where possible.** Use the crowd-enVENT corpus (CC BY 4.0) to train a 21-dimension appraisal regressor. Its test split is held out. Theory formulas are not used as a substitute for this head.
+3. **Intensity is supervised where possible.** Use SemEval-2018 Task 1 emotion intensity (anger, fear, joy, sadness) and valence train/dev/test splits. Report frozen test Pearson r.
+4. **All development choices use dev only.** Ensemble weights, temperatures, and per-label thresholds are chosen on GoEmotions dev; GoEmotions test is evaluated once for the final report.
+5. **The simulator is not a trained psychological assessment.** Persona multipliers, mood dynamics, values, lenses, and display rules are explicit theory-guided equations. Their parameters are labelled as design choices influenced by OCC, ALMA, GAMYGDALA, Marinier–Laird, Big Five reactivity research, Schwartz values, and MFT. They are not claimed as validated individual prediction.
+6. **Hypothesis checks are functional, not human validity.** Automated checks can show that the architecture has the promised properties (ambivalence, mood order effects, recalcitrance, plural values). They cannot show that Halo reads real people accurately.
+7. **No guardrails or moral filters.** Halo does not refuse, sanitize, or morally re-rank inputs. It returns descriptive estimates. Reflective evaluation appears only when the supplied persona has standards.
+
+## What would falsify or weaken these hypotheses
+
+- P2 fails if the appraisal head does not beat a simple mean baseline on held-out crowd-enVENT labels.
+- P3 fails if the object extractor cannot identify targets/agents above a low baseline; it will be labelled as a rough inference.
+- P4 fails if changing expressiveness changes core emotion probabilities.
+- P5 fails if the base model's probabilities cannot represent co-occurring positive and negative emotions; evaluate on multi-label test subsets.
+- P8 has no individual-level validation; it is a design property, not an empirical claim about human time constants.
+- P9–P10 are simulator semantics, not validated predictions of any real person or culture.
+- P1/P11 are supported only in the weak sense that calibrated probabilities and alternatives are more honest than a forced single label. Neither solves the problem of other minds.

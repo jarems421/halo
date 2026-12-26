@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6803.57it/s]
+
+[aux] === Emotion intensity (SemEval-2018 EI-reg) ===
+[aux] intensity/anger: best epoch 7, dev BCE 0.6634, dev r 0.614
+[intensity] anger: test r=0.634 MAE=0.119 (n=1002)
+[aux] intensity/fear: best epoch 5, dev BCE 0.6712, dev r 0.626
+[intensity] fear: test r=0.662 MAE=0.110 (n=986)
+[aux] intensity/joy: best epoch 3, dev BCE 0.6636, dev r 0.691
+[intensity] joy: test r=0.674 MAE=0.113 (n=1105)
+[aux] intensity/sadness: best epoch 28, dev BCE 0.6638, dev r 0.651
+[intensity] sadness: test r=0.618 MAE=0.118 (n=975)
+[intensity] external GoEmotions presence r by emotion: {'anger': 0.501, 'fear': 0.404, 'joy': 0.432, 'sadness': 0.479}
+
+[aux] === Valence (SemEval-2018 V-reg) ===
+[aux] valence: best epoch 7, dev BCE 0.6312, dev r 0.764
+[valence] test r=0.722 MAE=0.120 (n=937)
+
+[aux] === Appraisal (crowd-enVENT, 21 dimensions) ===
+[appraisal] split sizes: {'train': 4320, 'val': 540, 'test': 540}
+[appraisal] epoch 01 val_bce 0.6132
+[appraisal] epoch 10 val_bce 0.6034
+[appraisal] epoch 20 val_bce 0.6165
+[appraisal] test mean r=0.464 median r=0.484 MAE(1-5)=1.10
+
+[aux] done in 9.0s

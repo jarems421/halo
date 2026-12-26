@@ -1,0 +1,33 @@
+[data] train 43410 dev 5426 test 5427
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4110.22it/s]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.26it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.25it/s]
+[cache] go_train: (43410, 384) in 199.1s
+[cache] go_dev: (5426, 384) in 25.4s
+[cache] go_test: (5427, 384) in 23.5s
+[nano] hashing features...
+[nano] feature extraction 2.9s, avg 99.5 feats
+[nano] pos_weight {'admiration': np.float32(3.08), 'amusement': np.float32(4.0), 'anger': np.float32(4.0), 'annoyance': np.float32(4.0), 'approval': np.float32(3.71), 'caring': np.float32(4.0), 'confusion': np.float32(4.0), 'curiosity': np.float32(4.0), 'desire': np.float32(4.0), 'disappointment': np.float32(4.0), 'disapproval': np.float32(4.0), 'disgust': np.float32(4.0), 'embarrassment': np.float32(4.0), 'excitement': np.float32(4.0), 'fear': np.float32(4.0), 'gratitude': np.float32(3.91), 'grief': np.float32(4.0), 'joy': np.float32(4.0), 'love': np.float32(4.0), 'nervousness': np.float32(4.0), 'optimism': np.float32(4.0), 'pride': np.float32(4.0), 'realization': np.float32(4.0), 'relief': np.float32(4.0), 'remorse': np.float32(4.0), 'sadness': np.float32(4.0), 'surprise': np.float32(4.0), 'neutral': np.float32(1.43)}
+[nano] epoch 01 loss 0.2763 dev_ap 0.4255 dev_nll 0.1293 (41.2s)
+[nano] epoch 02 loss 0.1507 dev_ap 0.4252 dev_nll 0.1212 (35.8s)
+[nano] epoch 03 loss 0.0826 dev_ap 0.4049 dev_nll 0.1354 (35.4s)
+[nano] epoch 04 loss 0.0526 dev_ap 0.3862 dev_nll 0.1621 (36.0s)
+[nano] epoch 05 loss 0.0380 dev_ap 0.3840 dev_nll 0.1817 (35.8s)
+[nano] epoch 06 loss 0.0303 dev_ap 0.3783 dev_nll 0.1951 (29.4s)
+[nano] best dev macro-AP 0.4255 at epoch 1
+[mini] epoch 01 loss 0.2995 dev_ap 0.3103 dev_nll 0.1381
+[mini] epoch 10 loss 0.2042 dev_ap 0.3594 dev_nll 0.1294
+[mini] epoch 20 loss 0.1762 dev_ap 0.3477 dev_nll 0.1317
+[mini] epoch 30 loss 0.1588 dev_ap 0.3398 dev_nll 0.1357
+[mini] epoch 40 loss 0.1485 dev_ap 0.3349 dev_nll 0.1368
+[mini] epoch 50 loss 0.1413 dev_ap 0.3320 dev_nll 0.1377
+[mini] epoch 60 loss 0.1377 dev_ap 0.3318 dev_nll 0.1373
+[mini] epoch 70 loss 0.1361 dev_ap 0.3320 dev_nll 0.1374
+[mini] best dev macro-AP 0.3602 at epoch 6
+[cal] temperatures nano=0.669 mini=0.739
+[ensemble] selected weight nano=0.60 mini=0.40 (dev macro-F1 0.5019)
+
+=== TEST SUMMARY ===
+nano      macroF1@.5 0.4117  tuned 0.4399  macroAP 0.4148  ECE(raw) 0.0540
+mini      macroF1@.5 0.3998  tuned 0.3976  macroAP 0.3642  ECE(raw) 0.0490
+ensemble  macroF1@.5 0.4412  tuned 0.4717  macroAP 0.4530  ECE(raw) 0.0217
+final ensemble ECE 0.0015  CI95 [0.44494887320655463, 0.49397146917535645]  total 652.3s

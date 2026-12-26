@@ -1,0 +1,70 @@
+{
+  "dataset": "SemEval-2018 Task 1 EI-reg English",
+  "targets": {
+    "anger": {
+      "n_train": 1701,
+      "n_dev": 388,
+      "n_test": 1002,
+      "dev_pearson_r": 0.6135095357894897,
+      "test_pearson_r": 0.6341098546981812,
+      "test_mae": 0.11931094527244568,
+      "test_pred_mean": 0.4996319115161896,
+      "test_gold_mean": 0.5193582773208618
+    },
+    "fear": {
+      "n_train": 2252,
+      "n_dev": 389,
+      "n_test": 986,
+      "dev_pearson_r": 0.6259166598320007,
+      "test_pearson_r": 0.6619760394096375,
+      "test_mae": 0.11032447963953018,
+      "test_pred_mean": 0.47846901416778564,
+      "test_gold_mean": 0.5110689401626587
+    },
+    "joy": {
+      "n_train": 1616,
+      "n_dev": 290,
+      "n_test": 1105,
+      "dev_pearson_r": 0.690650463104248,
+      "test_pearson_r": 0.6738717555999756,
+      "test_mae": 0.1133023276925087,
+      "test_pred_mean": 0.5580024719238281,
+      "test_gold_mean": 0.5247303247451782
+    },
+    "sadness": {
+      "n_train": 1533,
+      "n_dev": 397,
+      "n_test": 975,
+      "dev_pearson_r": 0.6510816812515259,
+      "test_pearson_r": 0.6180853843688965,
+      "test_mae": 0.11790142208337784,
+      "test_pred_mean": 0.5063480138778687,
+      "test_gold_mean": 0.5115097165107727
+    }
+  },
+  "head": {
+    "hidden": 256,
+    "dropout": 0.25,
+    "test_mean_pearson_r": 0.6470107585191727
+  },
+  "note": "Each head predicts intensity of a target emotion conditional on that emotion being present. The test split is frozen and official-ID filtered.",
+  "external_goemotions_check": {
+    "anger": {
+      "presence_pearson_r": 0.5012544972117581,
+      "presence_times_intensity_pearson_r": 0.5058939095009236
+    },
+    "fear": {
+      "presence_pearson_r": 0.4036358824432136,
+      "presence_times_intensity_pearson_r": 0.43573341625881457
+    },
+    "joy": {
+      "presence_pearson_r": 0.43222134916435395,
+      "presence_times_intensity_pearson_r": 0.47777710803378337
+    },
+    "sadness": {
+      "presence_pearson_r": 0.47886881981979335,
+      "presence_times_intensity_pearson_r": 0.4865919562539402
+    },
+    "mean_presence_pearson_r": 0.4539951371597797
+  }
+}

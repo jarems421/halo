@@ -1,0 +1,22 @@
+# Local environment and caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.uploads/
+server.log
+server.pid
+*.exit
+.DS_Store
+
+# Downloaded model caches (re-downloadable; see README / docs/DATA_SOURCES.md)
+# Trained reports and small artifacts in models/ are kept on purpose as evidence.
+models/minilm/
+models/whisper/
+models/roberta_goemotions/
+
+# 129 MB from-scratch embedding table (above GitHub's 100 MB file limit; rebuild with training/train_emotion.py)
+models/emotion_nano.pt
+
+# NRC terms ask users not to redistribute SemEval-2018 data; kept locally for research use only
+data/semeval2018/

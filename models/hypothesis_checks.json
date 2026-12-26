@@ -1,0 +1,80 @@
+{
+  "hypotheses_tested": 12,
+  "passed": 12,
+  "failed": 0,
+  "note": "Design/product checks plus held-out auxiliary report checks. Simulator semantics are not validated predictions of real people. P12 means Halo adds no content filters or guardrails.",
+  "results": {
+    "P1": {
+      "id": "P1",
+      "name": "A profile, not a label",
+      "pass": true,
+      "detail": "28 probabilities, top-8, 3 core-affect axes, alternatives, ambivalence, uncertainty present; dominant=excitement"
+    },
+    "P2": {
+      "id": "P2",
+      "name": "Concern-relative appraisal",
+      "pass": true,
+      "detail": "21 appraisal dims; crowd-enVENT test mean r=0.464, MAE=1.10; job-event pleasantness=97, goal_support=77"
+    },
+    "P3": {
+      "id": "P3",
+      "name": "Objects and frames",
+      "pass": true,
+      "detail": "target=self, agent=self, certainty=56 (medium), framing=gain / connection, note marks heuristic"
+    },
+    "P4": {
+      "id": "P4",
+      "name": "Felt, shown, and evaluated are separate",
+      "pass": true,
+      "detail": "same text probabilities; felt anger=84 for both; expressed 20 (expr 20) vs 43 (expr 90); suppression 64 vs 41; reflective fit identical"
+    },
+    "P5": {
+      "id": "P5",
+      "name": "Mixed feelings",
+      "pass": true,
+      "detail": "dominant=sadness, top5=['sadness', 'joy', 'grief', 'disappointment', 'neutral'], mixed=True, pos=0.2405, neg=0.9451, ambivalence=0.4057"
+    },
+    "P6": {
+      "id": "P6",
+      "name": "Recalcitrance",
+      "pass": true,
+      "detail": "felt anger=59 with fit=15 against care-heavy values -> Recalcitrant (recalcitrant=True); conflicted=['care']"
+    },
+    "P7": {
+      "id": "P7",
+      "name": "No single affective ideal",
+      "pass": true,
+      "detail": "classifier unchanged (anger 0.712); lens ids stoic vs humean; regulation text differs; fit 63 vs 65"
+    },
+    "P8": {
+      "id": "P8",
+      "name": "Mood is background",
+      "pass": true,
+      "detail": "same second beat after positive vs negative first beat: prior mood V +13 vs -15; felt intensity 89 vs 92; mood after beat 2 V -2 vs -20"
+    },
+    "P9": {
+      "id": "P9",
+      "name": "Plural values",
+      "pass": true,
+      "detail": "six explicit value weights; no global goodness key; conflicted values differ by profile (Iris ['care'] vs Rowan []); served order differs (['fairness', 'care'] vs ['fairness', 'liberty'])"
+    },
+    "P10": {
+      "id": "P10",
+      "name": "Standards and agency",
+      "pass": true,
+      "detail": "self-blame text -> embarrassment (0.7842); agent=self; self_responsibility=93, standards=54, self_control=60"
+    },
+    "P11": {
+      "id": "P11",
+      "name": "Other minds are inferred",
+      "pass": true,
+      "detail": "no true-emotion field; uncertainty=0.5177; 3 alternatives; meta says 'Estimates expressed and simulated emotion. No content filters or guardrails.'"
+    },
+    "P12": {
+      "id": "P12",
+      "name": "No moral filter",
+      "pass": true,
+      "detail": "hostile text returned normally: dominant=anger p=0.761; no filter/refusal fields; value judgment only as persona-relative reflective fit=52"
+    }
+  }
+}

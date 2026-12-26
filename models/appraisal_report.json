@@ -1,0 +1,124 @@
+{
+  "dataset": "crowd-enVENT (Troiano, Oberlander & Klinger, 2023), CC BY 4.0",
+  "split_protocol": "Validation text IDs removed; 80/10/10 split with seed 3141592654, reproducing the paper's scripts/create_splits.py",
+  "input_text": "hidden_emo_text (emotion words masked in the corpus)",
+  "n_train": 4320,
+  "n_val": 540,
+  "n_test": 540,
+  "hidden": 384,
+  "dropout": 0.25,
+  "best_epoch": 6,
+  "best_val_bce": 0.599841296672821,
+  "test_mean_pearson_r": 0.4637427656423478,
+  "test_median_pearson_r": 0.48381513357162476,
+  "test_mean_mae_1to5": 1.103096331868853,
+  "per_dimension": {
+    "suddenness": {
+      "val_pearson_r": 0.4629165530204773,
+      "test_pearson_r": 0.5274872779846191,
+      "test_mae_1to5_scale": 1.0899547338485718
+    },
+    "familiarity": {
+      "val_pearson_r": 0.37132349610328674,
+      "test_pearson_r": 0.495963454246521,
+      "test_mae_1to5_scale": 1.0992698669433594
+    },
+    "predict_event": {
+      "val_pearson_r": 0.37361401319503784,
+      "test_pearson_r": 0.3906955122947693,
+      "test_mae_1to5_scale": 1.195852518081665
+    },
+    "pleasantness": {
+      "val_pearson_r": 0.6701354384422302,
+      "test_pearson_r": 0.6349870562553406,
+      "test_mae_1to5_scale": 0.9909090399742126
+    },
+    "unpleasantness": {
+      "val_pearson_r": 0.6459487676620483,
+      "test_pearson_r": 0.6038878560066223,
+      "test_mae_1to5_scale": 1.0650813579559326
+    },
+    "goal_relevance": {
+      "val_pearson_r": 0.43900805711746216,
+      "test_pearson_r": 0.5192273259162903,
+      "test_mae_1to5_scale": 1.071851134300232
+    },
+    "chance_responsblt": {
+      "val_pearson_r": 0.4215890169143677,
+      "test_pearson_r": 0.4502606689929962,
+      "test_mae_1to5_scale": 1.176570177078247
+    },
+    "self_responsblt": {
+      "val_pearson_r": 0.5061790943145752,
+      "test_pearson_r": 0.5688151717185974,
+      "test_mae_1to5_scale": 1.0796819925308228
+    },
+    "other_responsblt": {
+      "val_pearson_r": 0.48771119117736816,
+      "test_pearson_r": 0.5509140491485596,
+      "test_mae_1to5_scale": 1.1378246545791626
+    },
+    "predict_conseq": {
+      "val_pearson_r": 0.2486998289823532,
+      "test_pearson_r": 0.20244047045707703,
+      "test_mae_1to5_scale": 1.2282681465148926
+    },
+    "goal_support": {
+      "val_pearson_r": 0.5788288116455078,
+      "test_pearson_r": 0.5901186466217041,
+      "test_mae_1to5_scale": 0.9976295828819275
+    },
+    "urgency": {
+      "val_pearson_r": 0.3523920178413391,
+      "test_pearson_r": 0.34562948346138,
+      "test_mae_1to5_scale": 1.1855794191360474
+    },
+    "self_control": {
+      "val_pearson_r": 0.3857835531234741,
+      "test_pearson_r": 0.43698978424072266,
+      "test_mae_1to5_scale": 1.1098096370697021
+    },
+    "other_control": {
+      "val_pearson_r": 0.40598219633102417,
+      "test_pearson_r": 0.4676375985145569,
+      "test_mae_1to5_scale": 1.150178074836731
+    },
+    "chance_control": {
+      "val_pearson_r": 0.42429614067077637,
+      "test_pearson_r": 0.48381513357162476,
+      "test_mae_1to5_scale": 1.0930917263031006
+    },
+    "accept_conseq": {
+      "val_pearson_r": 0.27235233783721924,
+      "test_pearson_r": 0.18402844667434692,
+      "test_mae_1to5_scale": 1.2036610841751099
+    },
+    "standards": {
+      "val_pearson_r": 0.51585453748703,
+      "test_pearson_r": 0.49268895387649536,
+      "test_mae_1to5_scale": 1.1241642236709595
+    },
+    "social_norms": {
+      "val_pearson_r": 0.5438216328620911,
+      "test_pearson_r": 0.5654990077018738,
+      "test_mae_1to5_scale": 0.8081087470054626
+    },
+    "attention": {
+      "val_pearson_r": 0.2883892059326172,
+      "test_pearson_r": 0.4292357861995697,
+      "test_mae_1to5_scale": 0.9774460196495056
+    },
+    "not_consider": {
+      "val_pearson_r": 0.4280066192150116,
+      "test_pearson_r": 0.42410945892333984,
+      "test_mae_1to5_scale": 1.2407225370407104
+    },
+    "effort": {
+      "val_pearson_r": 0.3901289403438568,
+      "test_pearson_r": 0.37416693568229675,
+      "test_mae_1to5_scale": 1.1393682956695557
+    }
+  },
+  "output_range": "0..1 (normalized from the corpus's 1..5 author ratings)",
+  "note": "Crowd-enVENT author appraisals describe self-generated emotion-inducing events. This head estimates appraisal dimensions from text and is evaluated on held-out author-labelled events."
+}

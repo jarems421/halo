@@ -1,0 +1,13 @@
+{
+  "dataset": "SemEval-2018 Task 1 V-reg English (valence of tweets)",
+  "n_train": 1181,
+  "n_dev": 449,
+  "n_test": 937,
+  "dev_pearson_r": 0.7642654180526733,
+  "test_pearson_r": 0.7221939563751221,
+  "test_mae": 0.1202007457613945,
+  "hidden": 256,
+  "dropout": 0.25,
+  "best_epoch": 7,
+  "note": "Valence scores in SemEval-2018 range from negative to positive; scores here are normalized to [0,1] as released in the task files."
+}

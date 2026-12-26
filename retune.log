@@ -1,0 +1,7 @@
+[retune] temperatures: {'nano': 0.6692, 'mini': 0.7393, 'roberta': 1.0706}
+[retune] selected weights {'nano': 0.05, 'mini': 0.15, 'roberta': 0.8} (dev macro-F1 0.5532)
+[retune] final test macro-F1 0.5212 CI [0.49865274683229105, 0.5432950311952868] ECE 0.0015 macro-AP 0.5275
+[retune] nano     @0.5 0.4117  tuned 0.4399  AP 0.4148  ECE 0.0540
+[retune] mini     @0.5 0.3998  tuned 0.3976  AP 0.3642  ECE 0.0490
+[retune] roberta  @0.5 0.4499  tuned 0.5066  AP 0.5137  ECE 0.0053
+[retune] done in 43.2s

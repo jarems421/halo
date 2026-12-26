@@ -1,0 +1,2128 @@
+{
+  "description": "Every URL cited in Halo's research and philosophy notes, deduplicated.",
+  "compiled": "2026-12-26",
+  "unique_sources": 190,
+  "by_document": {
+    "research_notes.md": {
+      "title": "Research and evidence notes",
+      "count": 47,
+      "urls": [
+        "https://docs.typesafe.ai/concepts/system-one",
+        "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+        "https://arxiv.org/html/2609.37647",
+        "https://sentientindexlabs.com/publications/silt-rp-009",
+        "https://aclanthology.org/2020.acl-main.372.pdf",
+        "https://research.google/blog/goemotions-a-dataset-for-fine-grained-emotion-classification",
+        "https://github.com/google-research/google-research/blob/master/goemotions/README.md",
+        "https://aclanthology.org/2021.findings-emnlp.219.pdf",
+        "https://huggingface.co/SamLowe/roberta-base-go_emotions",
+        "https://aclanthology.org/S18-1001.pdf",
+        "https://aclanthology.org/L18-1030.pdf",
+        "https://huggingface.co/datasets/araoye01/sem_eval_2018_task_1",
+        "https://direct.mit.edu/coli/article/49/1/1/112909/Dimensional-Modeling-of-Emotions-in-Text-with",
+        "https://aclanthology.org/2025.clpsych-1.1.pdf",
+        "https://github.com/sarnthil/crowd-enVent-modeling",
+        "https://aclanthology.org/2025.conll-1.16.pdf",
+        "https://huggingface.co/Horizon-Labs/multilingual-emotions-base",
+        "https://huggingface.co/AliceYin/goemotions-roberta-large-focal-sota",
+        "https://aclanthology.org/2025.findings-naacl.443.pdf",
+        "https://xsci.com/preprint/doi/10.66977/xsci.2610.000g.pdf",
+        "https://www.cambridge.org/core/books/abs/cognitive-structure-of-emotions/appraisal-the-value-system-and-primary-sources-of-intensity/A42C0763DCFB4AF678BF0F26EA422085",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4243519",
+        "https://alma.dfki.de/papers/aamas05.pdf",
+        "https://alma.dfki.de/papers/iva06.pdf",
+        "https://ii.tudelft.nl/~joostb/files/Popescu_Broekens_Someren_2013.pdf",
+        "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/marinier_laird_cogsci_2007_computationalmodeling.pdf",
+        "https://journals.sagepub.com/doi/full/10.1177/00332941251335575",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12758648",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0357470",
+        "https://journals.sagepub.com/doi/full/10.1177/08902070251409429",
+        "https://psycnet.apa.org/fulltext/2025-34347-001.html",
+        "https://liris-accede.ec-lyon.fr/",
+        "https://dl.acm.org/doi/fullHtml/10.1145/3310195.3310201",
+        "https://proceedings.neurips.cc/paper_files/paper/2022/hash/75ff01252ab45ce278cb060effce4ca1-Abstract-Datasets_and_Benchmarks.html",
+        "https://github.com/hendrycks/emodiversity",
+        "https://veatic.github.io/",
+        "https://openaccess.thecvf.com/content/WACV2024/papers/Ren_VEATIC_Video-Based_Emotion_and_Affect_Tracking_in_Context_Dataset_WACV_2024_paper.pdf",
+        "https://openaccess.thecvf.com/content/ICCVW_2019/papers/CVPM/Thao_Multimodal_Deep_Models_for_Predicting_Affective_Responses_Evoked_by_Movies_ICCVW_2019_paper.pdf",
+        "https://www.mdpi.com/1424-8220/21/24/8356",
+        "http://proceedings.mlr.press/v70/guo17a/guo17a.pdf",
+        "https://aclanthology.org/2020.emnlp-main.21.pdf",
+        "https://aclanthology.org/2025.acl-long.1042.pdf",
+        "https://aclanthology.org/2025.acl-long.925.pdf",
+        "https://aclanthology.org/2023.wassa-1.19.pdf",
+        "https://docs.typesafe.ai/introduction",
+        "https://huggingface.co/Horizon-Labs/multilingual-emotions-small",
+        "https://aclanthology.org/2024.naacl-short.51.pdf"
+      ]
+    },
+    "philosophy_emotions_notes.md": {
+      "title": "Philosophy of emotion notes",
+      "count": 79,
+      "urls": [
+        "https://plato.stanford.edu/entries/emotion/",
+        "https://iep.utm.edu/theories-of-emotion",
+        "https://oecs.mit.edu/pub/iho7yj85",
+        "https://plato.stanford.edu/entries/james",
+        "https://plato.stanford.edu/entries/emotions-17th18th/LD2Descartes.html",
+        "https://plato.stanford.edu/entries/descartes-ethics",
+        "https://royalsocietypublishing.org/rstb/article/351/1346/1413/18994/The-somatic-marker-hypothesis-and-the-possible",
+        "https://www.pnas.org/doi/10.1073/pnas.0406666101",
+        "https://www.sciencedirect.com/science/article/pii/S0149763405001053",
+        "https://plato.stanford.edu/entries/aristotle-rhetoric",
+        "https://plato.stanford.edu/entries/ethics-ancient",
+        "https://plato.stanford.edu/entries/stoicism",
+        "https://iep.utm.edu/stoicmind",
+        "https://plato.stanford.edu/entries/emotions-17th18th/LD5Spinoza.html",
+        "https://plato.stanford.edu/entries/emotions-17th18th/LD8Hume.html",
+        "https://www.cambridge.org/core/books/abs/upheavals-of-thought/emotions-as-judgments-of-value/3AA4D644A03AF48EAE461A7767FA0565",
+        "https://www.cambridge.org/core/books/abs/upheavals-of-thought/introduction/CA20761E3EFBD7033287866355D6B4BF",
+        "https://journals.sagepub.com/doi/10.1177/1754073912468165",
+        "https://www.tandfonline.com/doi/full/10.1080/02699930902928969",
+        "https://journals.sagepub.com/doi/full/10.1177/1754073911410742",
+        "https://psycnet.apa.org/fulltext/2025-34347-001.html",
+        "https://eclass.uoa.gr/modules/document/file.php/PHS384/Tappolet%20-%20ch%201.pdf",
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1746-8361.2011.01259.x",
+        "https://mitpress.mit.edu/9780262540575/the-rationality-of-emotion",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1746-8361.2007.01105.x",
+        "https://academic.oup.com/pq/article-abstract/53/211/214/1610968",
+        "https://link.springer.com/article/10.1007/s11097-007-9077-8",
+        "https://link.springer.com/article/10.1007/s11097-014-9373-z",
+        "https://academic.oup.com/scan/article/12/1/1/2823712",
+        "https://journals.sagepub.com/doi/full/10.1177/17456916251319045",
+        "https://pubmed.ncbi.nlm.nih.gov/12529060",
+        "https://www.affective-science.org/pubs/1999/RussellFB1999.pdf",
+        "https://iep.utm.edu/sartre-ex",
+        "https://plato.stanford.edu/entries/sartre",
+        "https://plato.stanford.edu/entries/phenomenology",
+        "https://onlinelibrary.wiley.com/doi/10.1111/phib.12340",
+        "https://plato.stanford.edu/entries/fitting-attitude-theories",
+        "https://link.springer.com/article/10.1007/s11098-025-02355-3",
+        "https://compass.onlinelibrary.wiley.com/doi/full/10.1111/phc3.70133",
+        "https://journals.sagepub.com/doi/full/10.1177/0963721414550708",
+        "https://journals.sagepub.com/doi/10.1177/17540739231214564",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/spc3.12108",
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00428/full",
+        "https://www.sciencedirect.com/science/article/pii/S2352154616302029",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/9781118339893.wbeccp126",
+        "http://www.davidmatsumoto.com/content/2005%20matsumoto%20yoo%20hirayama%20petrova.pdf",
+        "https://link.springer.com/article/10.1007/s42761-025-00320-1",
+        "https://plato.stanford.edu/entries/other-minds",
+        "https://plato.stanford.edu/entries/empathy",
+        "https://plato.stanford.edu/entries/folkpsych-simulation/",
+        "https://plato.stanford.edu/entries/mencius",
+        "https://plato.stanford.edu/entries/emotions-chinese",
+        "https://plato.stanford.edu/entries/confucius",
+        "https://plato.stanford.edu/entries/xunzi",
+        "https://plato.stanford.edu/entries/laozi",
+        "https://plato.stanford.edu/entries/zhuangzi",
+        "https://plato.stanford.edu/entries/ethics-chinese",
+        "https://plato.stanford.edu/entries/ethics-indian-buddhism",
+        "https://plato.stanford.edu/entries/concept-emotion-india",
+        "https://plato.stanford.edu/entries/mind-indian-buddhism",
+        "https://plato.stanford.edu/entries/al-ghazali",
+        "https://brill.com/display/book/edcoll/9789004290952/B9789004290952_008.xml",
+        "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/6899b421-c9fb-445b-a8e8-64e9c6a1c379/content",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/9781444367072.wbiee936",
+        "https://library.oapen.org/bitstream/id/1f1f63ff-4998-4960-9552-3f28504dc7ff/9780429438189_10.4324_9780429438189-17.pdf",
+        "https://onlinelibrary.wiley.com/doi/10.1111/dewb.12461",
+        "https://www.science.org/doi/10.1126/science.aaw8160",
+        "https://journals.sagepub.com/doi/10.1111/j.1745-6916.2007.00043.x",
+        "https://culture-emotion-lab.stanford.edu/sites/culture_emotion_lab/files/media/file/tsai_the_cultural_shaping_of_emotion_2013.pdf",
+        "https://journals.sagepub.com/doi/10.1177/17540739231182680",
+        "https://plato.stanford.edu/entries/heidegger",
+        "https://onlinelibrary.wiley.com/doi/10.1111/phc3.12236",
+        "https://onlinelibrary.wiley.com/doi/10.1111/sjp.12089",
+        "https://academic.oup.com/nc/article/2020/1/niaa003/5850359",
+        "https://academic.oup.com/jmp/article-lookup/doi/10.1093/jmp/jhs010",
+        "https://aap.tandfonline.com/doi/full/10.1080/09672559.2025.2498985",
+        "https://plato.stanford.edu/entries/merleau-ponty",
+        "https://www.cambridge.org/core/books/abs/merleauponty/affect-and-sensibility/8FD4CFE3858E676413172068E2251230",
+        "https://oaj.fupress.net/index.php/pam/article/download/7256/7236/7181"
+      ]
+    },
+    "philosophy_morality_notes.md": {
+      "title": "Moral philosophy and moral psychology notes",
+      "count": 66,
+      "urls": [
+        "https://plato.stanford.edu/entries/metaethics/",
+        "https://plato.stanford.edu/entries/moral-realism/",
+        "https://plato.stanford.edu/entries/moore-moral/",
+        "https://plato.stanford.edu/entries/moral-cognitivism/",
+        "https://iep.utm.edu/eth-expr/",
+        "https://plato.stanford.edu/entries/moral-anti-realism/",
+        "https://plato.stanford.edu/entries/moral-motivation/",
+        "https://plato.stanford.edu/entries/moral-relativism/",
+        "https://plato.stanford.edu/entries/kant-moral/",
+        "https://plato.stanford.edu/entries/hume-moral/",
+        "https://davidhume.org/texts/t/3/full",
+        "https://plato.stanford.edu/entries/consequentialism/",
+        "https://plato.stanford.edu/entries/utilitarianism-history/",
+        "https://www.gutenberg.org/ebooks/11224",
+        "https://plato.stanford.edu/entries/ethics-deontological/",
+        "https://plato.stanford.edu/entries/aristotle-ethics/",
+        "https://plato.stanford.edu/entries/ethics-virtue/",
+        "https://plato.stanford.edu/entries/ethics-chinese/",
+        "https://plato.stanford.edu/entries/daoism/",
+        "https://iep.utm.edu/care-ethics/",
+        "https://plato.stanford.edu/entries/african-ethics/",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/9781444367072.wbiee936",
+        "https://plato.stanford.edu/entries/ethics-indian-buddhism/",
+        "https://plato.stanford.edu/entries/natural-law-ethics/",
+        "https://plato.stanford.edu/entries/capability-approach/",
+        "https://plato.stanford.edu/entries/contractarianism/",
+        "https://plato.stanford.edu/entries/contractualism/",
+        "https://plato.stanford.edu/entries/rawls/",
+        "https://plato.stanford.edu/entries/moral-sentimentalism/",
+        "https://plato.stanford.edu/entries/smith-moral-political/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/",
+        "https://www.tandfonline.com/doi/full/10.1080/17439760802650519",
+        "https://www.cambridge.org/core/books/cambridge-handbook-of-moral-psychology/moral-emotions/4646BF0B4C990A61C83C126B066FBB64",
+        "https://doi.org/10.1037/0033-295X.108.4.814",
+        "https://plato.stanford.edu/entries/moral-psych-emp/",
+        "https://onlinelibrary.wiley.com/doi/10.1111/mila.12001",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev-psych-072220-104358",
+        "https://www.mdpi.com/2076-328x/16/1/20",
+        "https://www.sciencedirect.com/science/article/pii/B9780124072367000024",
+        "https://direct.mit.edu/jocn/article-abstract/23/9/2103/5179",
+        "https://journals.sagepub.com/doi/full/10.1177/1948550615592243",
+        "https://spssi.onlinelibrary.wiley.com/doi/10.1111/j.1540-4560.1994.tb01196.x",
+        "https://link.springer.com/chapter/10.1007/978-3-319-56352-7_3",
+        "https://plato.stanford.edu/entries/childhood",
+        "https://iep.utm.edu/moraldev",
+        "https://doi.org/10.1037/0033-2909.126.5.703",
+        "https://plato.stanford.edu/entries/moral-character",
+        "https://plato.stanford.edu/entries/moral-character-empirical",
+        "https://link.springer.com/article/10.1007/s10892-009-9054-2",
+        "https://plato.stanford.edu/entries/moral-luck/",
+        "https://plato.stanford.edu/entries/dirty-hands/",
+        "https://plato.stanford.edu/entries/moral-decision-uncertainty/",
+        "https://plato.stanford.edu/entries/value-pluralism/",
+        "https://plato.stanford.edu/entries/supererogation/",
+        "https://plato.stanford.edu/entries/blame/",
+        "https://plato.stanford.edu/entries/moral-responsibility/",
+        "https://plato.stanford.edu/entries/freewill/",
+        "https://plato.stanford.edu/entries/disagreement-moral/",
+        "https://plato.stanford.edu/entries/toleration/",
+        "https://ieeexplore.ieee.org/document/1667948",
+        "https://link.springer.com/article/10.1007/s00146-007-0099-0",
+        "https://link.springer.com/article/10.1007/s11023-020-09537-4",
+        "https://plato.stanford.edu/entries/ethics-ai",
+        "https://link.springer.com/article/10.1007/s11023-020-09539-2",
+        "https://arxiv.org/html/2402.05070",
+        "https://link.springer.com/article/10.1007/s11098-024-02249-w"
+      ]
+    },
+    "philosophy_hypotheses.md": {
+      "title": "Pre-training hypotheses",
+      "count": 0,
+      "urls": []
+    }
+  },
+  "sources": [
+    {
+      "label": "TypeSafe docs",
+      "url": "https://docs.typesafe.ai/concepts/system-one",
+      "labels": [
+        "TypeSafe docs"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "TypeSafe blog",
+      "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "labels": [
+        "TypeSafe blog"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "arXiv:2609.37647",
+      "url": "https://arxiv.org/html/2609.37647",
+      "labels": [
+        "arXiv:2609.37647"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Sentient Index Labs",
+      "url": "https://sentientindexlabs.com/publications/silt-rp-009",
+      "labels": [
+        "Sentient Index Labs"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Demszky et al., 2020",
+      "url": "https://aclanthology.org/2020.acl-main.372.pdf",
+      "labels": [
+        "Demszky et al., 2020"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Google Research",
+      "url": "https://research.google/blog/goemotions-a-dataset-for-fine-grained-emotion-classification",
+      "labels": [
+        "Google Research"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "README",
+      "url": "https://github.com/google-research/google-research/blob/master/goemotions/README.md",
+      "labels": [
+        "README"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Limits paper",
+      "url": "https://aclanthology.org/2021.findings-emnlp.219.pdf",
+      "labels": [
+        "Limits paper"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "SamLowe model card",
+      "url": "https://huggingface.co/SamLowe/roberta-base-go_emotions",
+      "labels": [
+        "SamLowe model card"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Mohammad et al., 2018",
+      "url": "https://aclanthology.org/S18-1001.pdf",
+      "labels": [
+        "Mohammad et al., 2018"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Mohammad & Kiritchenko, 2018",
+      "url": "https://aclanthology.org/L18-1030.pdf",
+      "labels": [
+        "Mohammad & Kiritchenko, 2018"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "data card",
+      "url": "https://huggingface.co/datasets/araoye01/sem_eval_2018_task_1",
+      "labels": [
+        "data card"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Troiano et al., 2023",
+      "url": "https://direct.mit.edu/coli/article/49/1/1/112909/Dimensional-Modeling-of-Emotions-in-Text-with",
+      "labels": [
+        "Troiano et al., 2023"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "CLPsych 2025",
+      "url": "https://aclanthology.org/2025.clpsych-1.1.pdf",
+      "labels": [
+        "CLPsych 2025"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "dataset repo",
+      "url": "https://github.com/sarnthil/crowd-enVent-modeling",
+      "labels": [
+        "dataset repo"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "CoNLL 2025",
+      "url": "https://aclanthology.org/2025.conll-1.16.pdf",
+      "labels": [
+        "CoNLL 2025"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Horizon-Labs",
+      "url": "https://huggingface.co/Horizon-Labs/multilingual-emotions-base",
+      "labels": [
+        "Horizon-Labs"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "AliceYin model card",
+      "url": "https://huggingface.co/AliceYin/goemotions-roberta-large-focal-sota",
+      "labels": [
+        "AliceYin model card"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Hard Emotion Test, NAACL 2025",
+      "url": "https://aclanthology.org/2025.findings-naacl.443.pdf",
+      "labels": [
+        "Hard Emotion Test, NAACL 2025"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "preprint",
+      "url": "https://xsci.com/preprint/doi/10.66977/xsci.2610.000g.pdf",
+      "labels": [
+        "preprint"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Cambridge, 2022",
+      "url": "https://www.cambridge.org/core/books/abs/cognitive-structure-of-emotions/appraisal-the-value-system-and-primary-sources-of-intensity/A42C0763DCFB4AF678BF0F26EA422085",
+      "labels": [
+        "Cambridge, 2022"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Clore & Ortony, 2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4243519",
+      "labels": [
+        "Clore & Ortony, 2013"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Gebhard, 2005",
+      "url": "https://alma.dfki.de/papers/aamas05.pdf",
+      "labels": [
+        "Gebhard, 2005"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Gebhard & Kipp, 2006",
+      "url": "https://alma.dfki.de/papers/iva06.pdf",
+      "labels": [
+        "Gebhard & Kipp, 2006"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Popescu, Broekens & van Someren, 2013",
+      "url": "https://ii.tudelft.nl/~joostb/files/Popescu_Broekens_Someren_2013.pdf",
+      "labels": [
+        "Popescu, Broekens & van Someren, 2013"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Marinier & Laird, 2007",
+      "url": "https://web.eecs.umich.edu/~soar/sitemaker/docs/pubs/marinier_laird_cogsci_2007_computationalmodeling.pdf",
+      "labels": [
+        "Marinier & Laird, 2007"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Sacchi & Dan-Glauser, 2025",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/00332941251335575",
+      "labels": [
+        "Sacchi & Dan-Glauser, 2025"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Sacchi & Dan-Glauser review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12758648",
+      "labels": [
+        "Sacchi & Dan-Glauser review"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "PLOS One, 2026",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0357470",
+      "labels": [
+        "PLOS One, 2026"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Wenzel et al., 2026",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/08902070251409429",
+      "labels": [
+        "Wenzel et al., 2026"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "meta-analysis",
+      "url": "https://psycnet.apa.org/fulltext/2025-34347-001.html",
+      "labels": [
+        "meta-analysis",
+        "Yeo & Ong 2024, Psychological Bulletin"
+      ],
+      "cited_in": [
+        "research_notes.md",
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "dataset site",
+      "url": "https://liris-accede.ec-lyon.fr/",
+      "labels": [
+        "dataset site"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "ACM Datasets Column",
+      "url": "https://dl.acm.org/doi/fullHtml/10.1145/3310195.3310201",
+      "labels": [
+        "ACM Datasets Column"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "NeurIPS 2022",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/75ff01252ab45ce278cb060effce4ca1-Abstract-Datasets_and_Benchmarks.html",
+      "labels": [
+        "NeurIPS 2022"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "repo",
+      "url": "https://github.com/hendrycks/emodiversity",
+      "labels": [
+        "repo"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "VEATIC",
+      "url": "https://veatic.github.io/",
+      "labels": [
+        "VEATIC"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "WACV 2024",
+      "url": "https://openaccess.thecvf.com/content/WACV2024/papers/Ren_VEATIC_Video-Based_Emotion_and_Affect_Tracking_in_Context_Dataset_WACV_2024_paper.pdf",
+      "labels": [
+        "WACV 2024"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Thao et al., ICCVW 2019",
+      "url": "https://openaccess.thecvf.com/content/ICCVW_2019/papers/CVPM/Thao_Multimodal_Deep_Models_for_Predicting_Affective_Responses_Evoked_by_Movies_ICCVW_2019_paper.pdf",
+      "labels": [
+        "Thao et al., ICCVW 2019"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "AttendAffectNet, 2021",
+      "url": "https://www.mdpi.com/1424-8220/21/24/8356",
+      "labels": [
+        "AttendAffectNet, 2021"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Guo et al., ICML 2017",
+      "url": "http://proceedings.mlr.press/v70/guo17a/guo17a.pdf",
+      "labels": [
+        "Guo et al., ICML 2017"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "Desai & Durrett, EMNLP 2020",
+      "url": "https://aclanthology.org/2020.emnlp-main.21.pdf",
+      "labels": [
+        "Desai & Durrett, EMNLP 2020"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "ACL 2025",
+      "url": "https://aclanthology.org/2025.acl-long.1042.pdf",
+      "labels": [
+        "ACL 2025"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "CULEMO, ACL 2025",
+      "url": "https://aclanthology.org/2025.acl-long.925.pdf",
+      "labels": [
+        "CULEMO, ACL 2025"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "WASSA 2023",
+      "url": "https://aclanthology.org/2023.wassa-1.19.pdf",
+      "labels": [
+        "WASSA 2023"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "docs.typesafe.ai",
+      "url": "https://docs.typesafe.ai/introduction",
+      "labels": [
+        "docs.typesafe.ai"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "huggingface.co",
+      "url": "https://huggingface.co/Horizon-Labs/multilingual-emotions-small",
+      "labels": [
+        "huggingface.co"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "aclanthology.org",
+      "url": "https://aclanthology.org/2024.naacl-short.51.pdf",
+      "labels": [
+        "aclanthology.org"
+      ],
+      "cited_in": [
+        "research_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Emotion",
+      "url": "https://plato.stanford.edu/entries/emotion/",
+      "labels": [
+        "SEP: Emotion"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "IEP: Theories of Emotion",
+      "url": "https://iep.utm.edu/theories-of-emotion",
+      "labels": [
+        "IEP: Theories of Emotion"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Open Encyclopedia of Cognitive Science: Foundations of Emotion",
+      "url": "https://oecs.mit.edu/pub/iho7yj85",
+      "labels": [
+        "Open Encyclopedia of Cognitive Science: Foundations of Emotion"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: William James",
+      "url": "https://plato.stanford.edu/entries/james",
+      "labels": [
+        "SEP: William James"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Descartes on the Emotions",
+      "url": "https://plato.stanford.edu/entries/emotions-17th18th/LD2Descartes.html",
+      "labels": [
+        "SEP: Descartes on the Emotions"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Descartes' Ethics",
+      "url": "https://plato.stanford.edu/entries/descartes-ethics",
+      "labels": [
+        "SEP: Descartes' Ethics"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Damasio 1996, Phil. Trans. R. Soc. B",
+      "url": "https://royalsocietypublishing.org/rstb/article/351/1346/1413/18994/The-somatic-marker-hypothesis-and-the-possible",
+      "labels": [
+        "Damasio 1996, Phil. Trans. R. Soc. B"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Maia & McClelland 2004, PNAS",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.0406666101",
+      "labels": [
+        "Maia & McClelland 2004, PNAS"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Dunn et al. 2006, Neurosci. Biobehav. Rev.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0149763405001053",
+      "labels": [
+        "Dunn et al. 2006, Neurosci. Biobehav. Rev."
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Aristotle's Rhetoric",
+      "url": "https://plato.stanford.edu/entries/aristotle-rhetoric",
+      "labels": [
+        "SEP: Aristotle's Rhetoric"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Ancient Ethical Theory",
+      "url": "https://plato.stanford.edu/entries/ethics-ancient",
+      "labels": [
+        "SEP: Ancient Ethical Theory"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Stoicism",
+      "url": "https://plato.stanford.edu/entries/stoicism",
+      "labels": [
+        "SEP: Stoicism"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "IEP: Stoic Philosophy of Mind",
+      "url": "https://iep.utm.edu/stoicmind",
+      "labels": [
+        "IEP: Stoic Philosophy of Mind"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Spinoza on the Emotions",
+      "url": "https://plato.stanford.edu/entries/emotions-17th18th/LD5Spinoza.html",
+      "labels": [
+        "SEP: Spinoza on the Emotions"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Hume on the Emotions",
+      "url": "https://plato.stanford.edu/entries/emotions-17th18th/LD8Hume.html",
+      "labels": [
+        "SEP: Hume on the Emotions"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Nussbaum, Upheavals of Thought, ch. 1",
+      "url": "https://www.cambridge.org/core/books/abs/upheavals-of-thought/emotions-as-judgments-of-value/3AA4D644A03AF48EAE461A7767FA0565",
+      "labels": [
+        "Nussbaum, Upheavals of Thought, ch. 1"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Introduction",
+      "url": "https://www.cambridge.org/core/books/abs/upheavals-of-thought/introduction/CA20761E3EFBD7033287866355D6B4BF",
+      "labels": [
+        "Introduction"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Moors et al. 2013, Emotion Review",
+      "url": "https://journals.sagepub.com/doi/10.1177/1754073912468165",
+      "labels": [
+        "Moors et al. 2013, Emotion Review"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Scherer 2009, Cognition and Emotion",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02699930902928969",
+      "labels": [
+        "Scherer 2009, Cognition and Emotion"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Frijda & Parrott 2011, Emotion Review",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/1754073911410742",
+      "labels": [
+        "Frijda & Parrott 2011, Emotion Review"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Tappolet, Emotion and Perception",
+      "url": "https://eclass.uoa.gr/modules/document/file.php/PHS384/Tappolet%20-%20ch%201.pdf",
+      "labels": [
+        "Tappolet, Emotion and Perception"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Salmela 2011, Dialectica",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1746-8361.2011.01259.x",
+      "labels": [
+        "Salmela 2011, Dialectica"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "MIT Press: The Rationality of Emotion",
+      "url": "https://mitpress.mit.edu/9780262540575/the-rationality-of-emotion",
+      "labels": [
+        "MIT Press: The Rationality of Emotion"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Döring 2007, Dialectica",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1746-8361.2007.01105.x",
+      "labels": [
+        "Döring 2007, Dialectica"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Döring 2003, Philosophical Quarterly",
+      "url": "https://academic.oup.com/pq/article-abstract/53/211/214/1610968",
+      "labels": [
+        "Döring 2003, Philosophical Quarterly"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Colombetti 2007, Phenom. Cogn. Sci.",
+      "url": "https://link.springer.com/article/10.1007/s11097-007-9077-8",
+      "labels": [
+        "Colombetti 2007, Phenom. Cogn. Sci."
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Maiese 2014, Phenom. Cogn. Sci.",
+      "url": "https://link.springer.com/article/10.1007/s11097-014-9373-z",
+      "labels": [
+        "Maiese 2014, Phenom. Cogn. Sci."
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Barrett 2017, Social Cognitive and Affective Neuroscience",
+      "url": "https://academic.oup.com/scan/article/12/1/1/2823712",
+      "labels": [
+        "Barrett 2017, Social Cognitive and Affective Neuroscience"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Barrett et al. 2025, Perspectives on Psychological Science",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/17456916251319045",
+      "labels": [
+        "Barrett et al. 2025, Perspectives on Psychological Science"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Russell 2003, Psychological Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12529060",
+      "labels": [
+        "Russell 2003, Psychological Review"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Russell & Barrett 1999",
+      "url": "https://www.affective-science.org/pubs/1999/RussellFB1999.pdf",
+      "labels": [
+        "Russell & Barrett 1999"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "IEP: Sartre, Existentialism",
+      "url": "https://iep.utm.edu/sartre-ex",
+      "labels": [
+        "IEP: Sartre, Existentialism"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Jean-Paul Sartre",
+      "url": "https://plato.stanford.edu/entries/sartre",
+      "labels": [
+        "SEP: Jean-Paul Sartre"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Phenomenology",
+      "url": "https://plato.stanford.edu/entries/phenomenology",
+      "labels": [
+        "SEP: Phenomenology"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "D'Arms 2025, Analytic Philosophy",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/phib.12340",
+      "labels": [
+        "D'Arms 2025, Analytic Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Fitting Attitude Theories of Value",
+      "url": "https://plato.stanford.edu/entries/fitting-attitude-theories",
+      "labels": [
+        "SEP: Fitting Attitude Theories of Value"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "D'Arms & Jacobson, precis of Rational Sentimentalism",
+      "url": "https://link.springer.com/article/10.1007/s11098-025-02355-3",
+      "labels": [
+        "D'Arms & Jacobson, precis of Rational Sentimentalism"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Müller 2026, Philosophy Compass",
+      "url": "https://compass.onlinelibrary.wiley.com/doi/full/10.1111/phc3.70133",
+      "labels": [
+        "Müller 2026, Philosophy Compass"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Kashdan et al. 2015, Current Directions in Psychological Science",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/0963721414550708",
+      "labels": [
+        "Kashdan et al. 2015, Current Directions in Psychological Science"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Ip et al. 2024, Emotion Review",
+      "url": "https://journals.sagepub.com/doi/10.1177/17540739231214564",
+      "labels": [
+        "Ip et al. 2024, Emotion Review"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Larsen 2014, Social and Personality Psychology Compass",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/spc3.12108",
+      "labels": [
+        "Larsen 2014, Social and Personality Psychology Compass"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Berrios et al. 2015, Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00428/full",
+      "labels": [
+        "Berrios et al. 2015, Frontiers in Psychology"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Thompson et al. 2017, Current Opinion in Behavioral Sciences",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352154616302029",
+      "labels": [
+        "Thompson et al. 2017, Current Opinion in Behavioral Sciences"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Matsumoto 2013, The Encyclopedia of Cross-Cultural Psychology",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/9781118339893.wbeccp126",
+      "labels": [
+        "Matsumoto 2013, The Encyclopedia of Cross-Cultural Psychology"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Matsumoto et al. 2005, display-rule measure",
+      "url": "http://www.davidmatsumoto.com/content/2005%20matsumoto%20yoo%20hirayama%20petrova.pdf",
+      "labels": [
+        "Matsumoto et al. 2005, display-rule measure"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Affective Science 2025, \"Faking It Isn't Making It\"",
+      "url": "https://link.springer.com/article/10.1007/s42761-025-00320-1",
+      "labels": [
+        "Affective Science 2025, \"Faking It Isn't Making It\""
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Other Minds",
+      "url": "https://plato.stanford.edu/entries/other-minds",
+      "labels": [
+        "SEP: Other Minds"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Empathy",
+      "url": "https://plato.stanford.edu/entries/empathy",
+      "labels": [
+        "SEP: Empathy"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Folk Psychology as Mental Simulation",
+      "url": "https://plato.stanford.edu/entries/folkpsych-simulation/",
+      "labels": [
+        "SEP: Folk Psychology as Mental Simulation"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Mencius",
+      "url": "https://plato.stanford.edu/entries/mencius",
+      "labels": [
+        "SEP: Mencius"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: The Emotions in Early Chinese Philosophy",
+      "url": "https://plato.stanford.edu/entries/emotions-chinese",
+      "labels": [
+        "SEP: The Emotions in Early Chinese Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Confucius",
+      "url": "https://plato.stanford.edu/entries/confucius",
+      "labels": [
+        "SEP: Confucius"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Xunzi",
+      "url": "https://plato.stanford.edu/entries/xunzi",
+      "labels": [
+        "SEP: Xunzi"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Laozi",
+      "url": "https://plato.stanford.edu/entries/laozi",
+      "labels": [
+        "SEP: Laozi"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Zhuangzi",
+      "url": "https://plato.stanford.edu/entries/zhuangzi",
+      "labels": [
+        "SEP: Zhuangzi"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Chinese Ethics",
+      "url": "https://plato.stanford.edu/entries/ethics-chinese",
+      "labels": [
+        "SEP: Chinese Ethics"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Ethics in Indian Buddhism",
+      "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism",
+      "labels": [
+        "SEP: Ethics in Indian Buddhism"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: The Concept of Emotion in Classical Indian Philosophy",
+      "url": "https://plato.stanford.edu/entries/concept-emotion-india",
+      "labels": [
+        "SEP: The Concept of Emotion in Classical Indian Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Mind in Indian Buddhist Philosophy",
+      "url": "https://plato.stanford.edu/entries/mind-indian-buddhism",
+      "labels": [
+        "SEP: Mind in Indian Buddhist Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: al-Ghazali",
+      "url": "https://plato.stanford.edu/entries/al-ghazali",
+      "labels": [
+        "SEP: al-Ghazali"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Kukkonen, \"Al-Ghazālī on the Emotions\"",
+      "url": "https://brill.com/display/book/edcoll/9789004290952/B9789004290952_008.xml",
+      "labels": [
+        "Kukkonen, \"Al-Ghazālī on the Emotions\""
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "\"Psychological Themes in Classical Islamic Literature\"",
+      "url": "https://openaccess.ihu.edu.tr/server/api/core/bitstreams/6899b421-c9fb-445b-a8e8-64e9c6a1c379/content",
+      "labels": [
+        "\"Psychological Themes in Classical Islamic Literature\""
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Molefe, \"Ubuntu Ethics\"",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/9781444367072.wbiee936",
+      "labels": [
+        "Molefe, \"Ubuntu Ethics\"",
+        "Molefe, Ubuntu Ethics"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md",
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Metz, relational Ubuntu",
+      "url": "https://library.oapen.org/bitstream/id/1f1f63ff-4998-4960-9552-3f28504dc7ff/9780429438189_10.4324_9780429438189-17.pdf",
+      "labels": [
+        "Metz, relational Ubuntu"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Jecker 2025",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/dewb.12461",
+      "labels": [
+        "Jecker 2025"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Jackson et al. 2019, Science",
+      "url": "https://www.science.org/doi/10.1126/science.aaw8160",
+      "labels": [
+        "Jackson et al. 2019, Science"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Tsai 2007, Perspectives on Psychological Science",
+      "url": "https://journals.sagepub.com/doi/10.1111/j.1745-6916.2007.00043.x",
+      "labels": [
+        "Tsai 2007, Perspectives on Psychological Science"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Tsai et al. 2006",
+      "url": "https://culture-emotion-lab.stanford.edu/sites/culture_emotion_lab/files/media/file/tsai_the_cultural_shaping_of_emotion_2013.pdf",
+      "labels": [
+        "Tsai et al. 2006"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Parkinson 2023, Emotion Review",
+      "url": "https://journals.sagepub.com/doi/10.1177/17540739231182680",
+      "labels": [
+        "Parkinson 2023, Emotion Review"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Martin Heidegger, §2.2.3.1",
+      "url": "https://plato.stanford.edu/entries/heidegger",
+      "labels": [
+        "SEP: Martin Heidegger, §2.2.3.1"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Elpidorou 2015, Philosophy Compass",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/phc3.12236",
+      "labels": [
+        "Elpidorou 2015, Philosophy Compass"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Freeman 2014, Southern Journal of Philosophy",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/sjp.12089",
+      "labels": [
+        "Freeman 2014, Southern Journal of Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Ratcliffe / \"How mood tunes prediction\", Neuroscience of Consciousness",
+      "url": "https://academic.oup.com/nc/article/2020/1/niaa003/5850359",
+      "labels": [
+        "Ratcliffe / \"How mood tunes prediction\", Neuroscience of Consciousness"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Ratcliffe 2012, Journal of Medicine and Philosophy",
+      "url": "https://academic.oup.com/jmp/article-lookup/doi/10.1093/jmp/jhs010",
+      "labels": [
+        "Ratcliffe 2012, Journal of Medicine and Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Husserl, Studien zur Struktur des Bewusstseins, 2025 study",
+      "url": "https://aap.tandfonline.com/doi/full/10.1080/09672559.2025.2498985",
+      "labels": [
+        "Husserl, Studien zur Struktur des Bewusstseins, 2025 study"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP: Maurice Merleau-Ponty",
+      "url": "https://plato.stanford.edu/entries/merleau-ponty",
+      "labels": [
+        "SEP: Maurice Merleau-Ponty"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Affect and Sensibility",
+      "url": "https://www.cambridge.org/core/books/abs/merleauponty/affect-and-sensibility/8FD4CFE3858E676413172068E2251230",
+      "labels": [
+        "Affect and Sensibility"
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "Fuchs 2017, \"Intercorporeality and Interaffectivity\"",
+      "url": "https://oaj.fupress.net/index.php/pam/article/download/7256/7236/7181",
+      "labels": [
+        "Fuchs 2017, \"Intercorporeality and Interaffectivity\""
+      ],
+      "cited_in": [
+        "philosophy_emotions_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Metaethics",
+      "url": "https://plato.stanford.edu/entries/metaethics/",
+      "labels": [
+        "SEP, Metaethics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Realism",
+      "url": "https://plato.stanford.edu/entries/moral-realism/",
+      "labels": [
+        "SEP, Moral Realism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moore's Moral Philosophy",
+      "url": "https://plato.stanford.edu/entries/moore-moral/",
+      "labels": [
+        "SEP, Moore's Moral Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Cognitivism vs. Non-Cognitivism",
+      "url": "https://plato.stanford.edu/entries/moral-cognitivism/",
+      "labels": [
+        "SEP, Moral Cognitivism vs. Non-Cognitivism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "IEP, Ethical Expressivism",
+      "url": "https://iep.utm.edu/eth-expr/",
+      "labels": [
+        "IEP, Ethical Expressivism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Anti-Realism",
+      "url": "https://plato.stanford.edu/entries/moral-anti-realism/",
+      "labels": [
+        "SEP, Moral Anti-Realism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Motivation",
+      "url": "https://plato.stanford.edu/entries/moral-motivation/",
+      "labels": [
+        "SEP, Moral Motivation"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Relativism",
+      "url": "https://plato.stanford.edu/entries/moral-relativism/",
+      "labels": [
+        "SEP, Moral Relativism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Kant's Moral Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/",
+      "labels": [
+        "SEP, Kant's Moral Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Hume's Moral Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume-moral/",
+      "labels": [
+        "SEP, Hume's Moral Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Hume, Treatise 3.1.1",
+      "url": "https://davidhume.org/texts/t/3/full",
+      "labels": [
+        "Hume, Treatise 3.1.1"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Consequentialism",
+      "url": "https://plato.stanford.edu/entries/consequentialism/",
+      "labels": [
+        "SEP, Consequentialism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, The History of Utilitarianism",
+      "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+      "labels": [
+        "SEP, The History of Utilitarianism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Mill, Utilitarianism",
+      "url": "https://www.gutenberg.org/ebooks/11224",
+      "labels": [
+        "Mill, Utilitarianism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Deontological Ethics",
+      "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+      "labels": [
+        "SEP, Deontological Ethics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Aristotle's Ethics",
+      "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+      "labels": [
+        "SEP, Aristotle's Ethics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Virtue Ethics",
+      "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+      "labels": [
+        "SEP, Virtue Ethics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Chinese Ethics",
+      "url": "https://plato.stanford.edu/entries/ethics-chinese/",
+      "labels": [
+        "SEP, Chinese Ethics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Daoism",
+      "url": "https://plato.stanford.edu/entries/daoism/",
+      "labels": [
+        "SEP, Daoism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "IEP, Care Ethics",
+      "url": "https://iep.utm.edu/care-ethics/",
+      "labels": [
+        "IEP, Care Ethics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, African Ethics",
+      "url": "https://plato.stanford.edu/entries/african-ethics/",
+      "labels": [
+        "SEP, African Ethics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Ethics in Indian Buddhism",
+      "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism/",
+      "labels": [
+        "SEP, Ethics in Indian Buddhism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Natural Law Ethics",
+      "url": "https://plato.stanford.edu/entries/natural-law-ethics/",
+      "labels": [
+        "SEP, Natural Law Ethics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, The Capability Approach",
+      "url": "https://plato.stanford.edu/entries/capability-approach/",
+      "labels": [
+        "SEP, The Capability Approach"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Contractarianism",
+      "url": "https://plato.stanford.edu/entries/contractarianism/",
+      "labels": [
+        "SEP, Contractarianism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Contractualism",
+      "url": "https://plato.stanford.edu/entries/contractualism/",
+      "labels": [
+        "SEP, Contractualism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Rawls",
+      "url": "https://plato.stanford.edu/entries/rawls/",
+      "labels": [
+        "SEP, Rawls"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Sentimentalism",
+      "url": "https://plato.stanford.edu/entries/moral-sentimentalism/",
+      "labels": [
+        "SEP, Moral Sentimentalism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Adam Smith's Moral and Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/smith-moral-political/",
+      "labels": [
+        "SEP, Adam Smith's Moral and Political Philosophy"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Tangney, Stuewig & Mashek, Moral Emotions and Moral Behavior",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/",
+      "labels": [
+        "Tangney, Stuewig & Mashek, Moral Emotions and Moral Behavior"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Haidt & Morris, 2009",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/17439760802650519",
+      "labels": [
+        "Haidt & Morris, 2009"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Cambridge Handbook of Moral Psychology, ch. 10",
+      "url": "https://www.cambridge.org/core/books/cambridge-handbook-of-moral-psychology/moral-emotions/4646BF0B4C990A61C83C126B066FBB64",
+      "labels": [
+        "Cambridge Handbook of Moral Psychology, ch. 10"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Haidt, 2001",
+      "url": "https://doi.org/10.1037/0033-295X.108.4.814",
+      "labels": [
+        "Haidt, 2001"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Psychology: Empirical Approaches",
+      "url": "https://plato.stanford.edu/entries/moral-psych-emp/",
+      "labels": [
+        "SEP, Moral Psychology: Empirical Approaches"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Kahane, 2012",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/mila.12001",
+      "labels": [
+        "Kahane, 2012"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Annual Review of Psychology, 2022",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-psych-072220-104358",
+      "labels": [
+        "Annual Review of Psychology, 2022"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "MDPI, 2025",
+      "url": "https://www.mdpi.com/2076-328x/16/1/20",
+      "labels": [
+        "MDPI, 2025"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Graham et al., 2013",
+      "url": "https://www.sciencedirect.com/science/article/pii/B9780124072367000024",
+      "labels": [
+        "Graham et al., 2013"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Journal of Cognitive Neuroscience, 2011",
+      "url": "https://direct.mit.edu/jocn/article-abstract/23/9/2103/5179",
+      "labels": [
+        "Journal of Cognitive Neuroscience, 2011"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Social Psychological and Personality Science, 2015",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/1948550615592243",
+      "labels": [
+        "Social Psychological and Personality Science, 2015"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Schwartz, 1994",
+      "url": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/j.1540-4560.1994.tb01196.x",
+      "labels": [
+        "Schwartz, 1994"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Schwartz et al., 2017",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-56352-7_3",
+      "labels": [
+        "Schwartz et al., 2017"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, The Philosophy of Childhood",
+      "url": "https://plato.stanford.edu/entries/childhood",
+      "labels": [
+        "SEP, The Philosophy of Childhood"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "IEP, Moral Development",
+      "url": "https://iep.utm.edu/moraldev",
+      "labels": [
+        "IEP, Moral Development"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Psychological Bulletin, 2000",
+      "url": "https://doi.org/10.1037/0033-2909.126.5.703",
+      "labels": [
+        "Psychological Bulletin, 2000"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Character",
+      "url": "https://plato.stanford.edu/entries/moral-character",
+      "labels": [
+        "SEP, Moral Character"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Empirical Approaches to Moral Character",
+      "url": "https://plato.stanford.edu/entries/moral-character-empirical",
+      "labels": [
+        "SEP, Empirical Approaches to Moral Character"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Journal of Ethics, 2009",
+      "url": "https://link.springer.com/article/10.1007/s10892-009-9054-2",
+      "labels": [
+        "Journal of Ethics, 2009"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Luck",
+      "url": "https://plato.stanford.edu/entries/moral-luck/",
+      "labels": [
+        "SEP, Moral Luck"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, The Problem of Dirty Hands",
+      "url": "https://plato.stanford.edu/entries/dirty-hands/",
+      "labels": [
+        "SEP, The Problem of Dirty Hands"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Decision-Making Under Uncertainty",
+      "url": "https://plato.stanford.edu/entries/moral-decision-uncertainty/",
+      "labels": [
+        "SEP, Moral Decision-Making Under Uncertainty"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Value Pluralism",
+      "url": "https://plato.stanford.edu/entries/value-pluralism/",
+      "labels": [
+        "SEP, Value Pluralism"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Supererogation",
+      "url": "https://plato.stanford.edu/entries/supererogation/",
+      "labels": [
+        "SEP, Supererogation"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Blame",
+      "url": "https://plato.stanford.edu/entries/blame/",
+      "labels": [
+        "SEP, Blame"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Responsibility",
+      "url": "https://plato.stanford.edu/entries/moral-responsibility/",
+      "labels": [
+        "SEP, Moral Responsibility"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Free Will",
+      "url": "https://plato.stanford.edu/entries/freewill/",
+      "labels": [
+        "SEP, Free Will"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Moral Disagreement",
+      "url": "https://plato.stanford.edu/entries/disagreement-moral/",
+      "labels": [
+        "SEP, Moral Disagreement"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Toleration",
+      "url": "https://plato.stanford.edu/entries/toleration/",
+      "labels": [
+        "SEP, Toleration"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Moor, 2006",
+      "url": "https://ieeexplore.ieee.org/document/1667948",
+      "labels": [
+        "Moor, 2006"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Wallach, Franklin & Allen, 2007",
+      "url": "https://link.springer.com/article/10.1007/s00146-007-0099-0",
+      "labels": [
+        "Wallach, Franklin & Allen, 2007"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "van de Poel, 2020",
+      "url": "https://link.springer.com/article/10.1007/s11023-020-09537-4",
+      "labels": [
+        "van de Poel, 2020"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "SEP, Ethics of Artificial Intelligence and Robotics",
+      "url": "https://plato.stanford.edu/entries/ethics-ai",
+      "labels": [
+        "SEP, Ethics of Artificial Intelligence and Robotics"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Gabriel, 2020",
+      "url": "https://link.springer.com/article/10.1007/s11023-020-09539-2",
+      "labels": [
+        "Gabriel, 2020"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Sorensen et al., 2024",
+      "url": "https://arxiv.org/html/2402.05070",
+      "labels": [
+        "Sorensen et al., 2024"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    },
+    {
+      "label": "Beyond Preferences in AI Alignment, 2024",
+      "url": "https://link.springer.com/article/10.1007/s11098-024-02249-w",
+      "labels": [
+        "Beyond Preferences in AI Alignment, 2024"
+      ],
+      "cited_in": [
+        "philosophy_morality_notes.md"
+      ]
+    }
+  ]
+}
